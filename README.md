@@ -132,7 +132,7 @@ esac
 1. **Create the project directory and download Alpine.js:**
    ```bash
    mkdir -p ~/ussd_web && cd ~/ussd_web
-   wget -O alpine.min.js https://jsdelivr.net
+   wget -O alpine.min.js https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js
    ```
 
 2. **Save `modem-ui.py` inside `~/ussd_web`**, then create the `systemd` service:
